@@ -36,11 +36,11 @@
     "DownloadLinkInstall": "https://github.com/Zeffuro/NativeMeters/releases/download/1.1.0.1/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Zeffuro/NativeMeters/releases/download/1.1.0.1/latest.zip",
     "DownloadLinkTesting": "https://github.com/Zeffuro/NativeMeters/releases/download/1.1.0.1/latest.zip",
-    "DownloadCount": 2464.0,
+    "DownloadCount": 2465.0,
     "LastUpdated": 1795165913
   },
   {
-    "DownloadCount": 36.0,
+    "DownloadCount": 37.0,
     "Author": "Zeffuro",
     "Name": "ZeffLens",
     "InternalName": "ZeffLens",
