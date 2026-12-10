@@ -2,7 +2,7 @@
   "Author": "Zeffuro",
   "Name": "ZeffLens",
   "InternalName": "ZeffLens",
-  "AssemblyVersion": "1.0.0.1",
+  "AssemblyVersion": "1.0.0.2",
   "Description": "Compare update times, check process memory, and see what stays loaded after a plugin reload.",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/Zeffuro/ZeffLens",
