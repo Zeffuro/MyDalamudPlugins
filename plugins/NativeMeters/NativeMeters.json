@@ -2,7 +2,7 @@
   "Author": "Zeffuro",
   "Name": "NativeMeters",
   "InternalName": "NativeMeters",
-  "AssemblyVersion": "1.1.0.1",
+  "AssemblyVersion": "1.1.0.2",
   "Description": "Native DPS Meters for Final Fantasy XIV, still in beta and may be subject to change.",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/Zeffuro/NativeMeters",
@@ -31,6 +31,6 @@
   ],
   "IconUrl": "https://raw.githubusercontent.com/Zeffuro/NativeMeters/master/Media/icon.png",
   "Punchline": "Meters that feel like part of the game. Who needs ImGui when you have AtkNodes?",
-  "Changelog": "# 1.1.0.1\r\n\r\n- Added more bars, Stock Colors, and the AngelStyle preset.\r\n- Added Preserve Ends and fixed the Default Stylish bar.\r\n- Added Icon Style to Add Meter and more bar options to Party List Meters.\r\n- Added arrows to more dropdowns and fixed some config spacing and overlap.\r\n- Added translations and a language dropdown in General.",
+  "Changelog": "# 1.1.0.2\r\n\r\n- Reworked the config, setup wizard and Detailed Breakdown.\r\n- Moved Preview to the top of the config window. Closing the preview window turns it off.\r\n- Added Live, Static and Moving preview options for each meter and the Party List.\r\n- Added an optional Party List button.\r\n- Added an option to open the context menu by clicking the Party List meter text.\r\n- Visibility settings now also apply to the Party List meter.\r\n- Improved controller navigability in the configuration.\r\n- Fixed closing the color picker with X sometimes keeping the preview color.\r\n- Replaced Debug Mode with a Troubleshooting section.",
   "AcceptsFeedback": true
 }
